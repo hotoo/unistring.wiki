@@ -1,12 +1,20 @@
 
+## Unicode
+
 - https://github.com/mathiasbynens/esrever
+- https://github.com/essdot/spliddit
 - https://github.com/YingshanDeng/EmojiCharString
 - https://github.com/michaelrhodes/unicode-string
 - https://github.com/michaelrhodes/multichar-regex
 - https://github.com/alsotang/is-chinese
+- [4 Ways to Convert String to Character Array in JavaScript](https://www.samanthaming.com/tidbits/83-4-ways-to-convert-string-to-character-array/)
+- [How to split Unicode string to characters in JavaScript - Stack Overflow](https://stackoverflow.com/questions/35223206/how-to-split-unicode-string-to-characters-in-javascript)
 - https://stackoverflow.com/questions/18862256/how-to-detect-emoji-using-javascript
 - [How to check if a string contains emojis in JavaScript?](https://melvingeorge.me/blog/check-if-string-contain-emojis-javascript)
     - [How to check if a string contains emojis in JavaScript? - DEV Community](https://dev.to/melvin2016/how-to-check-if-a-string-contains-emojis-in-javascript-31pe)
+- [javascript - String Split With Unicode - Stack Overflow](https://stackoverflow.com/questions/30990466/string-split-with-unicode)
+- [java - Spilt String using Unicode delimiter - Stack Overflow](https://stackoverflow.com/questions/9612866/spilt-string-using-unicode-delimiter)
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split
 
 ## 汉字
 
