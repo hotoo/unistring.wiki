@@ -1,6 +1,11 @@
 
 ## Unicode
 
+- https://github.com/sindresorhus/string-length
+- https://github.com/Richienb/char-regex
+
+----
+
 - https://github.com/mathiasbynens/esrever
 - https://github.com/essdot/spliddit
 - https://github.com/YingshanDeng/EmojiCharString
